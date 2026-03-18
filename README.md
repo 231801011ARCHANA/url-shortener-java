@@ -24,7 +24,7 @@ A backend application that converts long URLs into short links and redirects use
 
 json
 {
-  "longUrl": "https://google.com"
+  "longUrl": "https://www.youtube.com/watch?v=vtPkZShrvXQ&list=PLu0W_9lII9agS67Uits0UnJyrYiXhDS6q"
 }
 
 # GET /{code}
